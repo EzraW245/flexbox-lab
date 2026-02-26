@@ -1,0 +1,48 @@
+/* Page Styles */
+body {
+  background-color: darkslateblue;
+  font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", "Verdana", "sans-serif";
+}
+/* Header */
+header {
+  background-color: dodgerblue;
+  padding: 10px;
+  align-content: center;
+	  flex-direction:column;
+	justify-content: center
+}
+header h1 {}
+/* Navigation */
+nav {}
+nav a {
+  text-decoration: none;
+	align-items: center;
+	flex-direction: row;
+	justify-content: space-evenly
+}
+a:link {
+  background-color: yellow;
+  padding: 10px;
+}
+nav a:hover {
+  background-color: springgreen;
+  font-size: 18px;
+}
+  /* Sections */
+  section {
+    padding: 32px;
+    margin: 10px;
+    border: 2px solid green;
+	  flex-direction: row-reverse;
+	  justify-content: space-evenly; 
+  }
+  /* Footer */
+  footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 20px;
+    border-color: teal;
+    margin-bottom: 10px;
+	  flex-direction: column
+		  
+  }
